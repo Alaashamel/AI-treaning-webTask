@@ -529,15 +529,18 @@ body.dark-mode .video-card {
 }
 
 .video-thumbnail {
-    position: relative;
-    width: 100%;
-    height: 180px;
-    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-}
+            position: relative;
+            width: 100%;
+            height: 180px;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            background-image: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
 
 .video-play-btn {
     width: 60px;
@@ -636,21 +639,53 @@ body.dark-mode .video-info p {
     z-index: 10;
 }
 
-.video-placeholder {
-    width: 100%;
-    aspect-ratio: 16/9;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    color: white;
-}
+.video-wrapper {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+        }
 
-.video-placeholder i {
-    font-size: 4rem;
-    margin-bottom: 1rem;
-    color: #7c3aed;
-}
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 8px;
+        }
+
+        .video-placeholder {
+            width: 100%;
+            aspect-ratio: 16/9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: white;
+            background: #1a1a2e;
+        }
+
+        .video-placeholder i {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            color: #7c3aed;
+        }
+
+        .video-iframe-container {
+            width: 100%;
+            aspect-ratio: 16/9;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .video-iframe-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
 
 /* Image Gallery Styles */
 .gallery-grid {
@@ -667,6 +702,9 @@ body.dark-mode .video-info p {
     cursor: pointer;
     aspect-ratio: 1;
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background-image: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background-size: cover;
+    background-position: center;
 }
 
 .gallery-item:hover .gallery-overlay {
@@ -722,8 +760,9 @@ body.dark-mode .video-info p {
 
 .gallery-modal img {
     max-width: 90%;
-    max-height: 85vh;
+    max-height: 70vh;
     border-radius: 8px;
+    object-fit: contain;
 }
 
 .gallery-modal-close {

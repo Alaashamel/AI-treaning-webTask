@@ -26,20 +26,54 @@ document.querySelectorAll('nav a').forEach(anchor => {
     });
 });
 
-// Video Modal
+// Video Modal with YouTube embeds
+const videoData = {
+    'intro': {
+        title: 'Introduction to AI',
+        desc: 'Learn the basics of artificial intelligence and its applications.',
+        duration: '10:21',
+        youtubeId: 'ubGZbqHA8kk' // AI for Everyone - DeepLearning.AI
+    },
+    'chatgpt': {
+        title: 'How to Use ChatGPT',
+        desc: 'A complete guide to using ChatGPT effectively.',
+        duration: '8:15',
+        youtubeId: '2p2-4K9K2mI' // ChatGPT Tutorial
+    },
+    'prompts': {
+        title: 'Mastering AI Prompts',
+        desc: 'Learn the art of writing effective AI prompts.',
+        duration: '12:45',
+        youtubeId: 'F7hnLJkG8y8' // Prompt Engineering Tutorial
+    },
+    'future': {
+        title: 'The Future of AI',
+        desc: 'Explore upcoming AI trends and innovations.',
+        duration: '15:30',
+        youtubeId: 'WS2P2-4K9K2mI' // AI Future
+    }
+};
+
 function openVideo(videoId) {
-    const titles = {
-        'intro': 'Introduction to AI',
-        'chatgpt': 'Getting Started with ChatGPT',
-        'prompts': 'Writing Better Prompts',
-        'future': 'The Future of AI'
-    };
-    document.getElementById('videoTitle').textContent = titles[videoId] || 'Video';
+    const video = videoData[videoId];
+    if (!video) return;
+    
+    document.getElementById('videoTitle').textContent = video.title;
+    document.getElementById('videoDesc').textContent = video.desc;
+    document.getElementById('videoDuration').textContent = video.duration;
+    
+    const iframeContainer = document.getElementById('videoIframeContainer');
+    iframeContainer.innerHTML = `<iframe src="https://www.youtube.com/embed/${video.youtubeId}?autoplay=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+    
     document.getElementById('videoModal').classList.add('show');
 }
 
 function closeVideo() {
     document.getElementById('videoModal').classList.remove('show');
+    // Clear iframe to stop video playback
+    setTimeout(() => {
+        document.getElementById('videoIframeContainer').innerHTML = '';
+    }, 300);
 }
 
 // Close modal on outside click
@@ -47,14 +81,38 @@ document.getElementById('videoModal').addEventListener('click', function(e) {
     if (e.target === this) closeVideo();
 });
 
-// Gallery
+// Gallery with real Unsplash images
 const galleryImages = [
-    { gradient: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', caption: 'AI-Generated Art #1 - Abstract Dreams' },
-    { gradient: 'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)', caption: 'AI-Generated Art #2 - Vibrant Sunset' },
-    { gradient: 'linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)', caption: 'AI-Generated Art #3 - Ocean Waves' },
-    { gradient: 'linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)', caption: 'AI-Generated Art #4 - Digital Nature' },
-    { gradient: 'linear-gradient(135deg, #fa709a 0%, #fee140 100%)', caption: 'AI-Generated Art #5 - Neon City' },
-    { gradient: 'linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)', caption: 'AI-Generated Art #6 - Cosmic Journey' }
+    { 
+        thumbnail: 'https://images.unsplash.com/photo-1677442136019-20580c2c7255?w=400&h=400&fit=crop',
+        full: 'https://images.unsplash.com/photo-1677442136019-20580c2c7255?w=1200&h=800&fit=crop',
+        caption: 'Neural Networks - Deep Learning Architecture' 
+    },
+    { 
+        thumbnail: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=400&h=400&fit=crop',
+        full: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1200&h=800&fit=crop',
+        caption: 'AI Robotics - The Future of Automation' 
+    },
+    { 
+        thumbnail: 'https://images.unsplash.com/photo-1558591710-4b3741e67469?w=400&h=400&fit=crop',
+        full: 'https://images.unsplash.com/photo-1558591710-4b3741e67469?w=1200&h=800&fit=crop',
+        caption: 'Digital Intelligence - Modern Computing' 
+    },
+    { 
+        thumbnail: 'https://images.unsplash.com/photo-1633356122544-f344324b4bdb?w=400&h=400&fit=crop',
+        full: 'https://images.unsplash.com/photo-1633356122544-f344324b4bdb?w=1200&h=800&fit=crop',
+        caption: 'Tech Innovation - AI Solutions' 
+    },
+    { 
+        thumbnail: 'https://images.unsplash.com/photo-1485827404702-89b55a2ee184?w=400&h=400&fit=crop',
+        full: 'https://images.unsplash.com/photo-1485827404702-89b55a2ee184?w=1200&h=800&fit=crop',
+        caption: 'Future Technology - AI Integration' 
+    },
+    { 
+        thumbnail: 'https://images.unsplash.com/photo-1535378917042-10aeb3445096?w=400&h=400&fit=crop',
+        full: 'https://images.unsplash.com/photo-1535378917042-10aeb3445096?w=1200&h=800&fit=crop',
+        caption: 'Visualization - AI Data Analysis' 
+    }
 ];
 let currentGalleryIndex = 0;
 
@@ -77,7 +135,8 @@ function navigateGallery(direction) {
 
 function updateGalleryDisplay() {
     const img = galleryImages[currentGalleryIndex];
-    document.getElementById('galleryImageDisplay').style.background = img.gradient;
+    document.getElementById('galleryImageDisplay').src = img.full;
+    document.getElementById('galleryImageDisplay').alt = img.caption;
     document.getElementById('galleryCaption').textContent = img.caption;
 }
 
