@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="800" fill="url(#bgGradient)"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="1200" height="180" fill="url(#bgGradient)"/>
+  <text x="600" y="80" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="white" text-anchor="middle">Artificial Intelligence Guide</text>
+  <text x="600" y="130" font-family="Arial, sans-serif" font-size="24" fill="#00d4ff" text-anchor="middle">Your comprehensive resource for understanding and using AI</text>
+  
+  <!-- Navigation -->
+  <g fill="#0f0f23">
+    <rect x="0" y="180" width="1200" height="50"/>
+  </g>
+  <text x="150" y="215" font-family="Arial, sans-serif" font-size="14" fill="#aaa" text-anchor="middle">What is AI?</text>
+  <text x="300" y="215" font-family="Arial, sans-serif" font-size="14" fill="#aaa" text-anchor="middle">Capabilities</text>
+  <text x="480" y="215" font-family="Arial, sans-serif" font-size="14" fill="#aaa" text-anchor="middle">Videos</text>
+  <text x="630" y="215" font-family="Arial, sans-serif" font-size="14" fill="#aaa" text-anchor="middle">Gallery</text>
+  <text x="780" y="215" font-family="Arial, sans-serif" font-size="14" fill="#aaa" text-anchor="middle">Installation</text>
+  <text x="950" y="215" font-family="Arial, sans-serif" font-size="14" fill="#00d4ff" text-anchor="middle">Quiz</text>
+  
+  <!-- Feature Cards -->
+  <rect x="50" y="280" width="250" height="150" rx="10" fill="#21262d"/>
+  <text x="175" y="320" font-family="Arial, sans-serif" font-size="20" fill="#7c3aed" text-anchor="middle">&#9679;</text>
+  <text x="175" y="350" font-family="Arial, sans-serif" font-size="18" fill="white" text-anchor="middle">Machine Learning</text>
+  <text x="175" y="380" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Systems that learn from data</text>
+  
+  <rect x="330" y="280" width="250" height="150" rx="10" fill="#21262d"/>
+  <text x="455" y="320" font-family="Arial, sans-serif" font-size="20" fill="#7c3aed" text-anchor="middle">&#9679;</text>
+  <text x="455" y="350" font-family="Arial, sans-serif" font-size="18" fill="white" text-anchor="middle">NLP</text>
+  <text x="455" y="380" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Natural Language Processing</text>
+  
+  <rect x="610" y="280" width="250" height="150" rx="10" fill="#21262d"/>
+  <text x="735" y="320" font-family="Arial, sans-serif" font-size="20" fill="#7c3aed" text-anchor="middle">&#9679;</text>
+  <text x="735" y="350" font-family="Arial, sans-serif" font-size="18" fill="white" text-anchor="middle">Computer Vision</text>
+  <text x="735" y="380" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Visual recognition</text>
+  
+  <rect x="890" y="280" width="250" height="150" rx="10" fill="#21262d"/>
+  <text x="1015" y="320" font-family="Arial, sans-serif" font-size="20" fill="#7c3aed" text-anchor="middle">&#9679;</text>
+  <text x="1015" y="350" font-family="Arial, sans-serif" font-size="18" fill="white" text-anchor="middle">Deep Learning</text>
+  <text x="1015" y="380" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Neural networks</text>
+  
+  <!-- Video Section -->
+  <text x="50" y="480" font-family="Arial, sans-serif" font-size="28" fill="white">Video Tutorials</text>
+  <rect x="50" y="500" width="280" height="160" rx="10" fill="#21262d"/>
+  <circle cx="190" cy="560" r="30" fill="rgba(255,255,255,0.2)"/>
+  <polygon points="185,550 185,570 200,560" fill="white"/>
+  <text x="190" y="610" font-family="Arial, sans-serif" font-size="16" fill="white" text-anchor="middle">Introduction to AI</text>
+  <text x="190" y="635" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">5:30</text>
+  
+  <rect x="350" y="500" width="280" height="160" rx="10" fill="#21262d"/>
+  <circle cx="490" cy="560" r="30" fill="rgba(255,255,255,0.2)"/>
+  <polygon points="485,550 485,570 500,560" fill="white"/>
+  <text x="490" y="610" font-family="Arial, sans-serif" font-size="16" fill="white" text-anchor="middle">Getting Started with ChatGPT</text>
+  <text x="490" y="635" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">8:15</text>
+  
+  <rect x="650" y="500" width="280" height="160" rx="10" fill="#21262d"/>
+  <circle cx="790" cy="560" r="30" fill="rgba(255,255,255,0.2)"/>
+  <polygon points="785,550 785,570 800,560" fill="white"/>
+  <text x="790" y="610" font-family="Arial, sans-serif" font-size="16" fill="white" text-anchor="middle">Writing Better Prompts</text>
+  <text x="790" y="635" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">12:45</text>
+  
+  <!-- Gallery Section -->
+  <text x="50" y="710" font-family="Arial, sans-serif" font-size="28" fill="white">AI Image Gallery</text>
+  <rect x="50" y="730" width="100" height="60" rx="8" fill="url(#cardGradient)"/>
+  <text x="100" y="765" font-family="Arial, sans-serif" font-size="10" fill="white" text-anchor="middle">Art #1</text>
+  <rect x="160" y="730" width="100" height="60" rx="8" fill="linear-gradient(#f093fb,#f5576c)"/>
+  <text x="210" y="765" font-family="Arial, sans-serif" font-size="10" fill="white" text-anchor="middle">Art #2</text>
+  <rect x="270" y="730" width="100" height="60" rx="8" fill="linear-gradient(#4facfe,#00f2fe)"/>
+  <text x="320" y="765" font-family="Arial, sans-serif" font-size="10" fill="white" text-anchor="middle">Art #3</text>
+  <rect x="380" y="730" width="100" height="60" rx="8" fill="linear-gradient(#43e97b,#38f9d7)"/>
+  <text x="430" y="765" font-family="Arial, sans-serif" font-size="10" fill="white" text-anchor="middle">Art #4</text>
+  <rect x="490" y="730" width="100" height="60" rx="8" fill="linear-gradient(#fa709a,#fee140)"/>
+  <text x="540" y="765" font-family="Arial, sans-serif" font-size="10" fill="white" text-anchor="middle">Art #5</text>
+  <rect x="600" y="730" width="100" height="60" rx="8" fill="linear-gradient(#a18cd1,#fbc2eb)"/>
+  <text x="650" y="765" font-family="Arial, sans-serif" font-size="10" fill="white" text-anchor="middle">Art #6</text>
+  
+  <!-- Footer -->
+  <rect x="0" y="760" width="1200" height="40" fill="#1a1a2e"/>
+  <text x="600" y="785" font-family="Arial, sans-serif" font-size="14" fill="#888" text-anchor="middle">AI Guide - Empowering anyone to understand and use artificial intelligence</text>
+</svg>
