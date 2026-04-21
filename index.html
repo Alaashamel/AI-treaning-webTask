@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Guide - Learn Artificial Intelligence</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Artificial Intelligence Guide</h1>
+        <p>Your comprehensive resource for understanding and using AI</p>
+        <button class="theme-toggle" id="themeToggle" title="Toggle Dark Mode">
+            <i class="fas fa-moon"></i>
+        </button>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#what-is-ai">What is AI?</a></li>
+            <li><a href="#capabilities">Capabilities</a></li>
+            <li><a href="#videos">Videos</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#installation">Installation</a></li>
+            <li><a href="#usage">How to Use</a></li>
+            <li><a href="#tools">Tools</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="what-is-ai">
+            <h2>What is Artificial Intelligence?</h2>
+            <p>Artificial Intelligence (AI) is a branch of computer science that enables machines to mimic human intelligence and perform tasks that typically require human cognitive functions. These include learning from experience, recognizing patterns, understanding natural language, making decisions, and solving problems.</p>
+            
+            <div class="hero-content">
+                <div class="feature-card">
+                    <h4><i class="fas fa-brain"></i> Machine Learning</h4>
+                    <p>Systems that learn from data and improve over time without being explicitly programmed for every task.</p>
+                </div>
+                <div class="feature-card">
+                    <h4><i class="fas fa-comments"></i> NLP</h4>
+                    <p>Enables machines to understand, interpret, and generate human language in a valuable way.</p>
+                </div>
+                <div class="feature-card">
+                    <h4><i class="fas fa-eye"></i> Computer Vision</h4>
+                    <p>Allows computers to interpret and make decisions based on visual information.</p>
+                </div>
+                <div class="feature-card">
+                    <h4><i class="fas fa-network-wired"></i> Deep Learning</h4>
+                    <p>Advanced neural networks that can process complex patterns in data.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="capabilities">
+            <h2>What Can We Do With AI?</h2>
+            <p>AI capabilities have expanded dramatically in recent years. Here's what you can accomplish with AI tools:</p>
+
+            <h3>Content Creation</h3>
+            <div class="highlight-box">
+                <p>Generate articles, essays, code, poetry, stories, and marketing copy. AI can assist with brainstorming ideas and improving existing content.</p>
+            </div>
+
+            <h3>Code Assistance</h3>
+            <div class="highlight-box">
+                <p>Write, debug, and explain code in multiple programming languages. Get help with algorithm design and code optimization.</p>
+            </div>
+
+            <h3>Data Analysis & Automation</h3>
+            <div class="highlight-box">
+                <p>Process large datasets, generate insights, create visualizations, automate repetitive tasks, and streamline workflows.</p>
+            </div>
+        </section>
+
+        <section id="videos">
+            <h2><i class="fas fa-video"></i> Video Tutorials</h2>
+            <p>Watch these video guides to learn more about AI:</p>
+
+            <div class="video-grid">
+                <div class="video-card" data-video="intro">
+                    <div class="video-thumbnail" onclick="openVideo('intro')">
+                        <div class="video-play-btn"><i class="fas fa-play"></i></div>
+                        <span class="video-duration">5:30</span>
+                    </div>
+                    <div class="video-info">
+                        <h4>Introduction to AI</h4>
+                        <p>Learn the basics of artificial intelligence and its applications.</p>
+                    </div>
+                </div>
+
+                <div class="video-card" data-video="chatgpt">
+                    <div class="video-thumbnail" onclick="openVideo('chatgpt')">
+                        <div class="video-play-btn"><i class="fas fa-play"></i></div>
+                        <span class="video-duration">8:15</span>
+                    </div>
+                    <div class="video-info">
+                        <h4>Getting Started with ChatGPT</h4>
+                        <p>A complete guide to using ChatGPT effectively.</p>
+                    </div>
+                </div>
+
+                <div class="video-card" data-video="prompts">
+                    <div class="video-thumbnail" onclick="openVideo('prompts')">
+                        <div class="video-play-btn"><i class="fas fa-play"></i></div>
+                        <span class="video-duration">12:45</span>
+                    </div>
+                    <div class="video-info">
+                        <h4>Writing Better Prompts</h4>
+                        <p>Master the art of writing effective AI prompts.</p>
+                    </div>
+                </div>
+
+                <div class="video-card" data-video="future">
+                    <div class="video-thumbnail" onclick="openVideo('future')">
+                        <div class="video-play-btn"><i class="fas fa-play"></i></div>
+                        <span class="video-duration">15:00</span>
+                    </div>
+                    <div class="video-info">
+                        <h4>The Future of AI</h4>
+                        <p>Explore upcoming AI trends and innovations.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="video-modal" id="videoModal">
+            <div class="video-modal-content">
+                <button class="video-modal-close" onclick="closeVideo()">&times;</button>
+                <div class="video-placeholder" id="videoPlaceholder">
+                    <i class="fas fa-robot"></i>
+                    <h3 id="videoTitle">Video Title</h3>
+                    <p style="color: #aaa; margin-top: 0.5rem;">Video content would play here</p>
+                </div>
+            </div>
+        </div>
+
+        <section id="gallery">
+            <h2><i class="fas fa-images"></i> AI Image Gallery</h2>
+            <p>Explore stunning images created with AI tools:</p>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openGallery(0)" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <div class="gallery-caption">AI-Generated Art #1</div>
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" onclick="openGallery(1)" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="gallery-caption">AI-Generated Art #2</div>
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" onclick="openGallery(2)" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <div class="gallery-caption">AI-Generated Art #3</div>
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" onclick="openGallery(3)" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                    <div class="gallery-caption">AI-Generated Art #4</div>
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" onclick="openGallery(4)" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                    <div class="gallery-caption">AI-Generated Art #5</div>
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" onclick="openGallery(5)" style="background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);">
+                    <div class="gallery-caption">AI-Generated Art #6</div>
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="gallery-modal" id="galleryModal">
+            <button class="gallery-modal-close" onclick="closeGallery()">&times;</button>
+            <button class="gallery-nav gallery-prev" onclick="navigateGallery(-1)"><i class="fas fa-chevron-left"></i></button>
+            <div id="galleryDisplay" style="text-align: center;">
+                <div style="width: 400px; height: 400px; margin: 0 auto; border-radius: 12px; display: flex; align-items: center; justify-content: center;" id="galleryImageDisplay">
+                    <i class="fas fa-robot" style="font-size: 8rem; color: #7c3aed;"></i>
+                </div>
+                <p id="galleryCaption" style="color: white; margin-top: 1rem; font-size: 1.2rem;"></p>
+            </div>
+            <button class="gallery-nav gallery-next" onclick="navigateGallery(1)"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+        <section id="installation">
+            <h2>Installing AI Tools</h2>
+            <p>Getting started with AI tools is easier than ever. Here are the common ways to install and access AI:</p>
+
+            <h3>Method 1: Web-Based Access (Easiest)</h3>
+            <p>Most AI tools can be accessed directly through web browsers without installation:</p>
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h4>Choose an AI Platform</h4>
+                    <p>Visit ChatGPT, Claude, Gemini, or others. Create an account.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h4>Verify Your Email</h4>
+                    <p>Check your inbox for a verification email and click the link.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h4>Start Using AI</h4>
+                    <p>Log in and start interacting. Most platforms offer free tiers.</p>
+                </div>
+            </div>
+
+            <h3>Method 2: Desktop Applications</h3>
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h4>Download the App</h4>
+                    <p>Visit the official website. Download the installer for Windows or Mac.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h4>Run the Installer</h4>
+                    <p>Double-click the downloaded file and follow the wizard.</p>
+                </div>
+            </div>
+
+            <h3>Method 3: Command Line (For Developers)</h3>
+            <div class="code-block">
+                <code><span class="comment"># Using npm</span>
+<span class="keyword">npm</span> install -g ai-cli
+
+<span class="comment"># Using pip</span>
+<span class="keyword">pip</span> install openai</code>
+            </div>
+
+            <div class="warning">
+                <strong>Note:</strong> CLI tools require API keys which may involve costs.
+            </div>
+        </section>
+
+        <section id="usage">
+            <h2>How to Use AI Effectively</h2>
+            <p>Getting the best results from AI requires technique. Here's how to use AI effectively:</p>
+
+            <h3>1. Write Clear Prompts</h3>
+            <div class="highlight-box">
+                <p><strong>Good:</strong> "Write a Python function that calculates average with error handling."</p>
+                <p><strong>Vague:</strong> "Write code for numbers."</p>
+            </div>
+
+            <h3>2. Provide Context & Iterate</h3>
+            <div class="highlight-box">
+                <p>Include background info. Break complex requests into steps. Ask for improvements if needed.</p>
+            </div>
+
+            <h3>3. Verify Important Information</h3>
+            <div class="warning">
+                <strong>Important:</strong> Always verify AI-generated code, facts, and important information.
+            </div>
+        </section>
+
+        <section id="tools">
+            <h2>Popular AI Tools</h2>
+            <p>Here are some of the most popular AI tools available today:</p>
+
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <h4><i class="fas fa-robot"></i> ChatGPT</h4>
+                    <p>OpenAI's conversational AI assistant for general help.</p>
+                    <span class="tag">Free & Paid</span>
+                </div>
+                <div class="tool-card">
+                    <h4><i class="fas fa-comment-dots"></i> Claude</h4>
+                    <p>Anthropic's AI known for thoughtful responses.</p>
+                    <span class="tag">Free & Paid</span>
+                </div>
+                <div class="tool-card">
+                    <h4><i class="fab fa-google"></i> Gemini</h4>
+                    <p>Google's multimodal AI for text, images, audio, video.</p>
+                    <span class="tag">Free & Paid</span>
+                </div>
+                <div class="tool-card">
+                    <h4><i class="fab fa-github"></i> GitHub Copilot</h4>
+                    <p>AI-powered code completion tool.</p>
+                    <span class="tag">Paid</span>
+                </div>
+                <div class="tool-card">
+                    <h4><i class="fas fa-paint-brush"></i> Midjourney</h4>
+                    <p>Create stunning images from text descriptions.</p>
+                    <span class="tag">Paid</span>
+                </div>
+                <div class="tool-card">
+                    <h4><i class="fas fa-image"></i> DALL-E</h4>
+                    <p>OpenAI's image generation tool.</p>
+                    <span class="tag">Credits</span>
+                </div>
+            </div>
+
+            <div class="success">
+                <strong>Tip:</strong> Start with free tiers to find which AI suits your needs best!
+            </div>
+        </section>
+
+        <section id="quiz">
+            <h2><i class="fas fa-question-circle"></i> Test Your Knowledge</h2>
+            <p>Take this interactive quiz to see what you've learned about AI!</p>
+
+            <div class="quiz-container">
+                <div class="quiz-question" data-question="1">
+                    <h4>1. What does AI stand for?</h4>
+                    <div class="quiz-options">
+                        <div class="quiz-option" data-value="A" onclick="selectOption(this, 1)">
+                            <input type="radio" class="quiz-radio" name="q1">
+                            <span class="quiz-label">Automated Internet</span>
+                        </div>
+                        <div class="quiz-option" data-value="B" onclick="selectOption(this, 1)">
+                            <input type="radio" class="quiz-radio" name="q1">
+                            <span class="quiz-label">Artificial Intelligence</span>
+                        </div>
+                        <div class="quiz-option" data-value="C" onclick="selectOption(this, 1)">
+                            <input type="radio" class="quiz-radio" name="q1">
+                            <span class="quiz-label">Advanced Integration</span>
+                        </div>
+                        <div class="quiz-option" data-value="D" onclick="selectOption(this, 1)">
+                            <input type="radio" class="quiz-radio" name="q1">
+                            <span class="quiz-label">Automated Integration</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quiz-question" data-question="2">
+                    <h4>2. Which AI tool is best for code assistance?</h4>
+                    <div class="quiz-options">
+                        <div class="quiz-option" data-value="A" onclick="selectOption(this, 2)">
+                            <input type="radio" class="quiz-radio" name="q2">
+                            <span class="quiz-label">Midjourney</span>
+                        </div>
+                        <div class="quiz-option" data-value="B" onclick="selectOption(this, 2)">
+                            <input type="radio" class="quiz-radio" name="q2">
+                            <span class="quiz-label">GitHub Copilot</span>
+                        </div>
+                        <div class="quiz-option" data-value="C" onclick="selectOption(this, 2)">
+                            <input type="radio" class="quiz-radio" name="q2">
+                            <span class="quiz-label">DALL-E</span>
+                        </div>
+                        <div class="quiz-option" data-value="D" onclick="selectOption(this, 2)">
+                            <input type="radio" class="quiz-radio" name="q2">
+                            <span class="quiz-label">Instagram</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quiz-question" data-question="3">
+                    <h4>3. What is a good AI prompt?</h4>
+                    <div class="quiz-options">
+                        <div class="quiz-option" data-value="A" onclick="selectOption(this, 3)">
+                            <input type="radio" class="quiz-radio" name="q3">
+                            <span class="quiz-label">"Help me"</span>
+                        </div>
+                        <div class="quiz-option" data-value="B" onclick="selectOption(this, 3)">
+                            <input type="radio" class="quiz-radio" name="q3">
+                            <span class="quiz-label">"Write a Python function to calculate factorial with error handling"</span>
+                        </div>
+                        <div class="quiz-option" data-value="C" onclick="selectOption(this, 3)">
+                            <input type="radio" class="quiz-radio" name="q3">
+                            <span class="quiz-label">"Do something"</span>
+                        </div>
+                        <div class="quiz-option" data-value="D" onclick="selectOption(this, 3)">
+                            <input type="radio" class="quiz-radio" name="q3">
+                            <span class="quiz-label">"AI is cool"</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quiz-question" data-question="4">
+                    <h4>4. What is Machine Learning?</h4>
+                    <div class="quiz-options">
+                        <div class="quiz-option" data-value="A" onclick="selectOption(this, 4)">
+                            <input type="radio" class="quiz-radio" name="q4">
+                            <span class="quiz-label">A programming language</span>
+                        </div>
+                        <div class="quiz-option" data-value="B" onclick="selectOption(this, 4)">
+                            <input type="radio" class="quiz-radio" name="q4">
+                            <span class="quiz-label">Systems that learn from data without explicit programming</span>
+                        </div>
+                        <div class="quiz-option" data-value="C" onclick="selectOption(this, 4)">
+                            <input type="radio" class="quiz-radio" name="q4">
+                            <span class="quiz-label">A type of robot</span>
+                        </div>
+                        <div class="quiz-option" data-value="D" onclick="selectOption(this, 4)">
+                            <input type="radio" class="quiz-radio" name="q4">
+                            <span class="quiz-label">A video game</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quiz-question" data-question="5">
+                    <h4>5. What should you always do with AI-generated content?</h4>
+                    <div class="quiz-options">
+                        <div class="quiz-option" data-value="A" onclick="selectOption(this, 5)">
+                            <input type="radio" class="quiz-radio" name="q5">
+                            <span class="quiz-label">Share it immediately</span>
+                        </div>
+                        <div class="quiz-option" data-value="B" onclick="selectOption(this, 5)">
+                            <input type="radio" class="quiz-radio" name="q5">
+                            <span class="quiz-label">Ignore it</span>
+                        </div>
+                        <div class="quiz-option" data-value="C" onclick="selectOption(this, 5)">
+                            <input type="radio" class="quiz-radio" name="q5">
+                            <span class="quiz-label">Verify important information</span>
+                        </div>
+                        <div class="quiz-option" data-value="D" onclick="selectOption(this, 5)">
+                            <input type="radio" class="quiz-radio" name="q5">
+                            <span class="quiz-label">Delete it</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="quiz-btn" onclick="submitQuiz()">Submit Answers</button>
+
+                <div class="quiz-result" id="quizResult">
+                    <div class="quiz-score" id="quizScore">0/5</div>
+                    <p id="quizMessage">Keep learning!</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+            
+            <h3>Is AI free to use?</h3>
+            <p>Many AI tools offer free tiers with limited usage. Paid plans provide more access.</p>
+            
+            <h3>Can AI replace human jobs?</h3>
+            <p>AI augments human capabilities rather than fully replacing most jobs.</p>
+            
+            <h3>Do I need programming skills to use AI?</h3>
+            <p>No! Many AI tools work through simple chat interfaces.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>AI Guide - Empowering anyone to understand and use artificial intelligence</p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Remember: AI is a tool to enhance your capabilities, not replace your judgment.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
