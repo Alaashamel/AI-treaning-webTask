@@ -81,36 +81,36 @@ document.getElementById('videoModal').addEventListener('click', function(e) {
     if (e.target === this) closeVideo();
 });
 
-// Gallery with real Unsplash images
+// Gallery with Picsum photos (free stock images)
 const galleryImages = [
     { 
-        thumbnail: 'https://images.unsplash.com/photo-1677442136019-20580c2c7255?w=400&h=400&fit=crop',
-        full: 'https://images.unsplash.com/photo-1677442136019-20580c2c7255?w=1200&h=800&fit=crop',
+        thumbnail: 'https://picsum.photos/seed/g1/400/400',
+        full: 'https://picsum.photos/seed/g1/800/600',
         caption: 'Neural Networks - Deep Learning Architecture' 
     },
     { 
-        thumbnail: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=400&h=400&fit=crop',
-        full: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1200&h=800&fit=crop',
+        thumbnail: 'https://picsum.photos/seed/g2/400/400',
+        full: 'https://picsum.photos/seed/g2/800/600',
         caption: 'AI Robotics - The Future of Automation' 
     },
     { 
-        thumbnail: 'https://images.unsplash.com/photo-1558591710-4b3741e67469?w=400&h=400&fit=crop',
-        full: 'https://images.unsplash.com/photo-1558591710-4b3741e67469?w=1200&h=800&fit=crop',
+        thumbnail: 'https://picsum.photos/seed/g3/400/400',
+        full: 'https://picsum.photos/seed/g3/800/600',
         caption: 'Digital Intelligence - Modern Computing' 
     },
     { 
-        thumbnail: 'https://images.unsplash.com/photo-1633356122544-f344324b4bdb?w=400&h=400&fit=crop',
-        full: 'https://images.unsplash.com/photo-1633356122544-f344324b4bdb?w=1200&h=800&fit=crop',
+        thumbnail: 'https://picsum.photos/seed/g4/400/400',
+        full: 'https://picsum.photos/seed/g4/800/600',
         caption: 'Tech Innovation - AI Solutions' 
     },
     { 
-        thumbnail: 'https://images.unsplash.com/photo-1485827404702-89b55a2ee184?w=400&h=400&fit=crop',
-        full: 'https://images.unsplash.com/photo-1485827404702-89b55a2ee184?w=1200&h=800&fit=crop',
+        thumbnail: 'https://picsum.photos/seed/g5/400/400',
+        full: 'https://picsum.photos/seed/g5/800/600',
         caption: 'Future Technology - AI Integration' 
     },
     { 
-        thumbnail: 'https://images.unsplash.com/photo-1535378917042-10aeb3445096?w=400&h=400&fit=crop',
-        full: 'https://images.unsplash.com/photo-1535378917042-10aeb3445096?w=1200&h=800&fit=crop',
+        thumbnail: 'https://picsum.photos/seed/g6/400/400',
+        full: 'https://picsum.photos/seed/g6/800/600',
         caption: 'Visualization - AI Data Analysis' 
     }
 ];
